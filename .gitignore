@@ -1,10 +1,29 @@
-# Python-generated files
+# Python
 __pycache__/
 *.py[oc]
+*$py.class
 build/
 dist/
 wheels/
-*.egg-info
+*.egg-info/
 
-# Virtual environments
-.venv
+# Virtual environments & env files
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Linters, type checkers & tests
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
